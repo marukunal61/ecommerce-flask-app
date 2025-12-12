@@ -1,0 +1,32 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.50.11.88:8080
+Press CTRL+C to quit
+10.50.2.114 - - [10/Dec/2025 05:46:08] "GET /health HTTP/1.1" 200 -
+10.50.1.189 - - [10/Dec/2025 05:46:10] "GET /health HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+Address already in use
+Port 8080 is in use by another program. Either identify and stop that program, or start the server with a different port.
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.50.11.88:8080
+Press CTRL+C to quit
+10.50.1.191 - - [11/Dec/2025 11:30:43] "GET /health HTTP/1.1" 200 -
+10.50.2.174 - - [11/Dec/2025 11:30:44] "GET /health HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.50.11.88:8080
+Press CTRL+C to quit
+10.50.1.191 - - [11/Dec/2025 11:33:08] "GET /health HTTP/1.1" 200 -
+10.50.2.174 - - [11/Dec/2025 11:33:08] "GET / HTTP/1.1" 200 -
+10.50.2.174 - - [11/Dec/2025 11:33:10] "GET /health HTTP/1.1" 200 -
